@@ -1,0 +1,9 @@
+---
+- name: WSL Ubuntu konfigurálása
+  hosts: wsl
+
+  tasks:
+    - name: Teszt fájl létrehozása
+      ansible.builtin.file:
+        path: /home/levii93/ansible_test.txt
+        state: touch
